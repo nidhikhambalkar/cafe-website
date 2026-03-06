@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brew Haven Cafe</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- LOADER -->
+
+<div id="loader">
+<div class="coffee-cup"></div>
+<p>Brewing your coffee...</p>
+</div>
+
+
+<!-- NAVBAR -->
+
+<header>
+
+<nav class="navbar">
+
+<h2 class="logo">Brew Haven</h2>
+
+<ul class="nav-links">
+
+<li><a href="#">Home</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<div class="nav-right">
+
+<input type="text" id="searchBar" placeholder="Search menu">
+
+<div class="cart">
+🛒 <span id="cart-count">0</span>
+</div>
+
+<button id="darkMode">🌙</button>
+
+</div>
+
+</nav>
+
+</header>
+
+
+<!-- CART POPUP -->
+
+<div id="cart-popup" class="cart-popup">
+
+<h3>Your Cart</h3>
+
+<ul id="cart-items"></ul>
+
+<p>Total Items: <span id="cart-total">0</span></p>
+
+<button onclick="closeCart()">Close</button>
+
+</div>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Welcome to Brew Haven</h1>
+
+<p>Fresh Coffee • Cozy Place • Delicious Food</p>
+
+<a href="#menu"><button>Explore Menu</button></a>
+
+</div>
+
+</section>
+
+
+<!-- MENU SECTION -->
+
+<section id="menu" class="menu reveal">
+
+<h2>Our Menu</h2>
+
+<div class="menu-container">
+
+
+<div class="menu-item">
+
+<img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+
+<h3>Cappuccino</h3>
+
+<p>Rich espresso with milk</p>
+
+<span>₹180</span>
+
+<button onclick="addToCart('Cappuccino')">Add to Cart</button>
+
+</div>
+
+
+<div class="menu-item">
+
+<img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+
+<h3>Latte</h3>
+
+<p>Smooth milk coffee</p>
+
+<span>₹160</span>
+
+<button onclick="addToCart('Latte')">Add to Cart</button>
+
+</div>
+
+
+<div class="menu-item">
+
+<img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587">
+
+<h3>Chocolate Cake</h3>
+
+<p>Moist chocolate cake</p>
+
+<span>₹220</span>
+
+<button onclick="addToCart('Chocolate Cake')">Add to Cart</button>
+
+</div>
+
+
+<div class="menu-item">
+
+<img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d">
+
+<h3>Veg Sandwich</h3>
+
+<p>Grilled veggie sandwich</p>
+
+<span>₹150</span>
+
+<button onclick="addToCart('Veg Sandwich')">Add to Cart</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about" class="about reveal">
+
+<h2>About Our Cafe</h2>
+
+<p>
+
+Brew Haven Cafe offers premium coffee made from fresh beans and a warm
+environment where people can relax, work, and enjoy delicious food.
+
+</p>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact reveal">
+
+<h2>Contact Us</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Brew Haven Cafe | Created by Nidhi</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

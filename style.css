@@ -1,0 +1,235 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f5f5;
+color:#333;
+}
+
+
+/* LOADER */
+
+#loader{
+position:fixed;
+width:100%;
+height:100vh;
+background:#3e2723;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+z-index:999;
+}
+
+.coffee-cup{
+width:60px;
+height:60px;
+border:6px solid white;
+border-top:6px solid transparent;
+border-radius:50%;
+animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+0%{transform:rotate(0)}
+100%{transform:rotate(360deg)}
+}
+
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:#3e2723;
+color:white;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+}
+
+.nav-right{
+display:flex;
+gap:15px;
+align-items:center;
+}
+
+#searchBar{
+padding:7px;
+border:none;
+border-radius:4px;
+}
+
+.cart{
+cursor:pointer;
+font-size:18px;
+}
+
+
+/* HERO */
+
+.hero{
+height:90vh;
+background:url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085") center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero button{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+background:#ff9800;
+color:white;
+cursor:pointer;
+}
+
+
+/* MENU */
+
+.menu{
+padding:80px 10%;
+text-align:center;
+}
+
+.menu-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.menu-item{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.menu-item:hover{
+transform:translateY(-8px);
+}
+
+.menu-item img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:8px;
+}
+
+.menu-item button{
+margin-top:10px;
+padding:8px 15px;
+background:#ff9800;
+border:none;
+color:white;
+cursor:pointer;
+}
+
+
+/* ABOUT */
+
+.about{
+padding:80px 10%;
+background:#fff3e0;
+text-align:center;
+}
+
+
+/* CONTACT */
+
+.contact{
+padding:80px 10%;
+text-align:center;
+}
+
+.contact form{
+display:flex;
+flex-direction:column;
+max-width:500px;
+margin:auto;
+gap:15px;
+}
+
+.contact input, textarea{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.contact button{
+background:#3e2723;
+color:white;
+border:none;
+padding:10px;
+cursor:pointer;
+}
+
+
+/* CART POPUP */
+
+.cart-popup{
+position:fixed;
+right:-300px;
+top:0;
+width:300px;
+height:100%;
+background:white;
+box-shadow:-3px 0 10px rgba(0,0,0,0.2);
+padding:20px;
+transition:0.4s;
+}
+
+.cart-popup.active{
+right:0;
+}
+
+
+/* SCROLL REVEAL */
+
+.reveal{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+
+/* DARK MODE */
+
+.dark{
+background:#1e1e1e;
+color:white;
+}
+
+.dark .menu-item{
+background:#333;
+color:white;
+}
